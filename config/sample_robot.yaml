@@ -1,0 +1,54 @@
+# Sample 6-axis industrial robot configuration
+name: sample_6axis_robot
+
+# DH parameters: [theta, d, a, alpha]
+# Standard industrial robot DH convention
+dh_parameters:
+  - theta: 0.0
+    d: 0.1625
+    a: 0.0
+    alpha: 1.570796  # pi/2
+  - theta: 0.0
+    d: 0.0
+    a: -0.425
+    alpha: 0.0
+  - theta: 0.0
+    d: 0.0
+    a: -0.3922
+    alpha: 0.0
+  - theta: 0.0
+    d: 0.1333
+    a: 0.0
+    alpha: 1.570796  # pi/2
+  - theta: 0.0
+    d: 0.0
+    a: 0.0
+    alpha: -1.570796  # -pi/2
+  - theta: 0.0
+    d: 0.0997
+    a: 0.0
+    alpha: 0.0
+
+# Joint limits (radians)
+joint_limits:
+  - min: -3.1416
+    max: 3.1416
+  - min: -2.0944
+    max: 2.0944
+  - min: -2.9671
+    max: 2.9671
+  - min: -3.1416
+    max: 3.1416
+  - min: -2.0944
+    max: 2.0944
+  - min: -6.2832
+    max: 6.2832
+
+# Base and tool offsets (optional)
+base_offset:
+  position: [0, 0, 0]
+  rotation: [0, 0, 0]  # Euler angles
+
+tool_offset:
+  position: [0, 0, 0]
+  rotation: [0, 0, 0]
